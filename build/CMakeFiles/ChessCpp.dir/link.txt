@@ -1,0 +1,3 @@
+C:\Users\LEGION\AppData\Local\Programs\Python\Python312\Lib\site-packages\cmake\data\bin\cmake.exe -E rm -f CMakeFiles\ChessCpp.dir/objects.a
+C:\msys64\mingw64\bin\ar.exe qc CMakeFiles\ChessCpp.dir/objects.a @CMakeFiles\ChessCpp.dir\objects1.rsp
+C:\msys64\mingw64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\ChessCpp.dir/objects.a -Wl,--no-whole-archive -o ChessCpp.exe -Wl,--out-implib,libChessCpp.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\ChessCpp.dir\linkLibs.rsp

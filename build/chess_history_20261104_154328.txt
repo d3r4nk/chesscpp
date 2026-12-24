@@ -1,0 +1,15 @@
+Match history
+aivsai | 2026-09-23 07:04 | IDQS wins
+aivsai | 2026-09-23 13:16 | IDQS wins
+aivsai | 2026-09-23 13:46 | Draw
+aivsai | 2026-09-23 13:56 | NegaMax wins
+aivsai | 2026-09-23 14:08 | IDQS wins
+aivsai | 2026-09-23 14:15 | IDQS wins
+aivsai | 2026-09-23 17:02 | IDQS wins
+aivsai | 2026-09-30 15:46 | IDQS wins
+aivsai | 2026-10-14 10:15 | IDQS wins
+
+Current game
+1. e4 Nf6
+2. c4 Nxe4
+3. c5 Nxc5

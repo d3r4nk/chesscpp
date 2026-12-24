@@ -1,0 +1,20 @@
+[
+{
+  "directory": "D:/chess_cpp/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=gnu++17 -o CMakeFiles\\ChessCpp.dir\\main.cpp.obj -c D:\\chess_cpp\\main.cpp",
+  "file": "D:/chess_cpp/main.cpp",
+  "output": "CMakeFiles/ChessCpp.dir/main.cpp.obj"
+},
+{
+  "directory": "D:/chess_cpp/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=gnu++17 -o CMakeFiles\\ChessCpp.dir\\ChessModel.cpp.obj -c D:\\chess_cpp\\ChessModel.cpp",
+  "file": "D:/chess_cpp/ChessModel.cpp",
+  "output": "CMakeFiles/ChessCpp.dir/ChessModel.cpp.obj"
+},
+{
+  "directory": "D:/chess_cpp/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=gnu++17 -o CMakeFiles\\ChessCpp.dir\\ChessAI.cpp.obj -c D:\\chess_cpp\\ChessAI.cpp",
+  "file": "D:/chess_cpp/ChessAI.cpp",
+  "output": "CMakeFiles/ChessCpp.dir/ChessAI.cpp.obj"
+}
+]

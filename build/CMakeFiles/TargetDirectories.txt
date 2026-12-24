@@ -1,0 +1,3 @@
+D:/chess_cpp/build/CMakeFiles/ChessCpp.dir
+D:/chess_cpp/build/CMakeFiles/edit_cache.dir
+D:/chess_cpp/build/CMakeFiles/rebuild_cache.dir
