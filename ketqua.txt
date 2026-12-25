@@ -1,0 +1,37 @@
+﻿series;game;negamax_white;think_ms;winner;result;plies;negamax_avg_ms;idqs_avg_ms
+Loat 1;1;1;1500;idqs;black_mates;70;1111;1420
+Loat 1;2;0;1500;idqs;white_mates;97;342;1428
+Loat 1;3;1;1500;idqs;black_mates;160;640;1467
+Loat 1;4;0;1500;idqs;white_mates;71;505;1430
+Loat 1;5;1;1500;draw;threefold;46;1031;1513
+Loat 1;6;0;1500;idqs;white_mates;103;567;1440
+Loat 1;7;1;1500;idqs;black_mates;102;568;1428
+Loat 1;8;0;1500;idqs;white_mates;93;398;1422
+Loat 1;9;1;1500;idqs;black_mates;94;757;1416
+Loat 1;10;0;1500;idqs;white_mates;77;240;1414
+Loat 1;11;1;1500;idqs;black_mates;118;985;1461
+Loat 1;12;0;1500;idqs;white_mates;59;534;1373
+Loat 1;13;1;1500;idqs;black_mates;54;1931;1406
+Loat 1;14;0;1500;draw;threefold;103;666;1521
+Loat 1;15;1;1500;idqs;black_mates;80;1085;1427
+Loat 1;16;0;1500;idqs;white_mates;55;671;1390
+Loat 1;17;1;1500;idqs;black_mates;84;587;1428
+Loat 1;18;0;1500;idqs;white_mates;127;534;1460
+Loat 1;19;1;1500;idqs;black_mates;118;1008;1454
+Loat 1;20;0;1500;idqs;white_mates;75;484;1400
+Loat 2;1;1;500;idqs;black_mates;58;991;482
+Loat 2;2;0;500;negamax;black_mates;70;1742;520
+Loat 2;3;1;500;draw;threefold;117;566;515
+Loat 2;4;0;500;idqs;white_mates;141;520;492
+Loat 2;5;1;500;draw;threefold;43;1248;523
+Loat 2;6;0;500;negamax;black_mates;64;734;521
+Loat 2;7;1;500;draw;threefold;86;600;513
+Loat 2;8;0;500;idqs;white_mates;61;615;471
+Loat 2;9;1;500;negamax;white_mates;69;2195;520
+Loat 2;10;0;500;idqs;white_mates;61;500;485
+Loat 2;11;1;500;idqs;black_mates;74;1361;484
+Loat 2;12;0;500;idqs;white_mates;123;796;495
+
+Summary;think_ms;games;NegaMax_wins;IDQS_wins;draws;NegaMax_win_pct;IDQS_win_pct;draw_pct
+Loat 1;1500;20;0;18;2;0;90;10
+Loat 2;500;12;3;6;3;25;50;25
